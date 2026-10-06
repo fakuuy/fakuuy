@@ -34,4 +34,4 @@ Rust y Python cuando hace falta (desktop, inferencia ONNX).
 - Estudio: [wefaber.net](https://wefaber.net)
 - Mail: [Mail Personal](mailto:hola@facupresa.com)
 - LinkedIn: [fakup](https://linkedin.com/in/fakup)
-- X: [@fakuu_uy](https://x.com/fakuu_sys)
+- X: [@faku_sys](https://x.com/faku_sys)
