@@ -33,5 +33,5 @@ Rust y Python cuando hace falta (desktop, inferencia ONNX).
 - Sitio: [Site](https://facupresa.com)
 - Estudio: [wefaber.net](https://wefaber.net)
 - Mail: [Mail Personal](mailto:hola@facupresa.com)
-- LinkedIn: [fakup](https://linkedin.com/in/fakup)
+- LinkedIn: [fakusys](https://linkedin.com/in/fakusys)
 - X: [@faku_sys](https://x.com/faku_sys)
