@@ -1,5 +1,8 @@
 # Facundo Presa
 
+<img width="2688" height="949" alt="Faku_GTA_Banner_Alt (Custom)" src="https://github.com/user-attachments/assets/75c2684b-7778-4a35-9cc9-a3236df3ba68" />
+
+
 Montevideo, Uruguay.
 
 Construyo software para que se use. Productos para Uruguay, herramientas que corren en tu máquina, sistemas full-stack que se despliegan.
